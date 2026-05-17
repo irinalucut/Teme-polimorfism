@@ -1,0 +1,12 @@
+public enum Rang {
+    I (1), II (2), III (3), IV (4), V (5);
+    private int value;
+
+    Rang(int value) {
+        this.value = value;
+    }
+
+    public int getValue() {
+        return value;
+    }
+}
